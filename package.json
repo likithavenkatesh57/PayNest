@@ -1,0 +1,19 @@
+{
+  "name": "paynest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hypothetical customer environment for VendriftAI business-context testing (round 3): PayNest (Fintech / Payments).",
+  "scripts": {
+    "check": "node scripts/check-syntax.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "aws-sdk": "2.1693.0",
+    "axios": "1.6.8",
+    "plaid": "8.5.4",
+    "stripe": "14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.17.58"
+  }
+}
