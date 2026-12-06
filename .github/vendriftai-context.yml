@@ -1,0 +1,42 @@
+# PROPOSED business-context file. VendriftAI does not read this today (OUTSTANDING).
+customer:
+  name: "PayNest"
+  sector: "Fintech / Payments"
+  scale: "Growth stage: about 600,000 users"
+  business_model: "Digital wallet: bank linking, card funding, 2FA, statements, CRM for support"
+services:
+  - name: "Bank account linking at onboarding"
+    paths: ["src/onboarding/linkBank.js"]
+    environment: production
+    business_criticality: critical
+    owner: "Onboarding squad"
+  - name: "Login and payment codes"
+    paths: ["src/auth/sendPaymentCode.js"]
+    environment: production
+    business_criticality: critical
+    owner: "Identity squad"
+  - name: "Monthly statements archive (legal retention)"
+    paths: ["src/statements/storeStatement.js"]
+    environment: production
+    business_criticality: high
+    owner: "Platform + Compliance"
+  - name: "Statement-ready email"
+    paths: ["src/statements/emailStatementReady.js"]
+    environment: production
+    business_criticality: medium
+    owner: "Platform"
+  - name: "Support cases created in Salesforce"
+    paths: ["src/support/openSupportCase.js"]
+    environment: production
+    business_criticality: high
+    owner: "Support Engineering"
+  - name: "Card funding (already on PaymentIntents)"
+    paths: ["src/card-funding/fundWallet.js"]
+    environment: production
+    business_criticality: high
+    owner: "Payments squad"
+change_freezes: []
+integrations:
+  erp:
+    enabled: false   # opt-in only; off by default (OUTSTANDING feature)
+    system: null

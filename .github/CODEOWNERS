@@ -1,0 +1,7 @@
+# Who owns what. Team handles are placeholders for this test.
+/src/onboarding/linkBank.js @paynest/onboarding-squad
+/src/auth/sendPaymentCode.js @paynest/identity-squad
+/src/statements/storeStatement.js @paynest/platform-compliance
+/src/statements/emailStatementReady.js @paynest/platform
+/src/support/openSupportCase.js @paynest/support-engineering
+/src/card-funding/fundWallet.js @paynest/payments-squad
