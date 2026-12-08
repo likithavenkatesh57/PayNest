@@ -1,0 +1,23 @@
+version: 1
+
+updates:
+  - vendor: plaid
+    directory: "/"
+    schedule:
+      interval: daily
+  - vendor: twilio-authy
+    directory: "/"
+    schedule:
+      interval: daily
+  - vendor: aws-sdk
+    directory: "/"
+    schedule:
+      interval: daily
+  - vendor: sendgrid
+    directory: "/"
+    schedule:
+      interval: daily
+  - vendor: salesforce
+    directory: "/"
+    schedule:
+      interval: daily
